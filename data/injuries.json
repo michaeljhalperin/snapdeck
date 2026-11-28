@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T08:32:59Z",
+ "updated": "2026-11-28T20:41:07Z",
  "source": "https://www.nfl.com/injuries/",
  "season": 2026,
  "week": 12,
@@ -1035,7 +1035,7 @@
    "pos": "DT",
    "injury": "Abdomen",
    "practice": "Full Participation in Practice",
-   "status": "Questionable"
+   "status": "Out"
   },
   {
    "team": "NYJ",
@@ -1435,6 +1435,15 @@
   },
   {
    "team": "NYG",
+   "name": "Elijah Campbell",
+   "key": "ELIJAH CAMPBELL",
+   "pos": "S",
+   "injury": "Hamstring",
+   "practice": "",
+   "status": "Out"
+  },
+  {
+   "team": "NYG",
    "name": "Abdul Carter",
    "key": "ABDUL CARTER",
    "pos": "LB",
@@ -1483,9 +1492,9 @@
    "name": "Andru Phillips",
    "key": "ANDRU PHILLIPS",
    "pos": "CB",
-   "injury": "",
+   "injury": "Neck",
    "practice": "Limited Participation in Practice",
-   "status": ""
+   "status": "Questionable"
   },
   {
    "team": "NYG",
@@ -2968,9 +2977,9 @@
    "name": "Raheim Sanders",
    "key": "RAHEIM SANDERS",
    "pos": "RB",
-   "injury": "Hip",
+   "injury": "",
    "practice": "Limited Participation in Practice",
-   "status": "Questionable"
+   "status": ""
   },
   {
    "team": "CLE",
@@ -2995,9 +3004,9 @@
    "name": "Jonathon Brooks",
    "key": "JONATHON BROOKS",
    "pos": "RB",
-   "injury": "",
+   "injury": "Groin",
    "practice": "Full Participation in Practice",
-   "status": ""
+   "status": "Questionable"
   },
   {
    "team": "CAR",
@@ -3013,27 +3022,27 @@
    "name": "Feleipe Franks",
    "key": "FELEIPE FRANKS",
    "pos": "TE",
-   "injury": "",
-   "practice": "Limited Participation in Practice",
-   "status": ""
+   "injury": "Wrist",
+   "practice": "Full Participation in Practice",
+   "status": "Questionable"
   },
   {
    "team": "CAR",
    "name": "Thomas Incoom",
    "key": "THOMAS INCOOM",
    "pos": "LB",
-   "injury": "",
-   "practice": "Limited Participation in Practice",
-   "status": ""
+   "injury": "Calf",
+   "practice": "Full Participation in Practice",
+   "status": "Questionable"
   },
   {
    "team": "CAR",
    "name": "Patrick Jones II",
    "key": "PATRICK JONES",
    "pos": "LB",
-   "injury": "",
+   "injury": "Ankle",
    "practice": "Did Not Participate In Practice",
-   "status": ""
+   "status": "Out"
   },
   {
    "team": "CAR",
@@ -3041,7 +3050,7 @@
    "key": "JACKSON KUWATCH",
    "pos": "LB",
    "injury": "",
-   "practice": "Did Not Participate In Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   },
   {
@@ -3058,9 +3067,9 @@
    "name": "Bobby Okereke",
    "key": "BOBBY OKEREKE",
    "pos": "LB",
-   "injury": "",
+   "injury": "Foot",
    "practice": "Did Not Participate In Practice",
-   "status": ""
+   "status": "Out"
   },
   {
    "team": "CAR",
@@ -3103,18 +3112,18 @@
    "name": "SirVocea Dennis",
    "key": "SIRVOCEA DENNIS",
    "pos": "LB",
-   "injury": "",
-   "practice": "Limited Participation in Practice",
-   "status": ""
+   "injury": "Back, Back",
+   "practice": "Did Not Participate In Practice",
+   "status": "Questionable"
   },
   {
    "team": "TB",
    "name": "Josh Hayes",
    "key": "JOSH HAYES",
    "pos": "CB",
-   "injury": "",
+   "injury": "Knee",
    "practice": "Full Participation in Practice",
-   "status": ""
+   "status": "Out"
   },
   {
    "team": "TB",
@@ -3122,7 +3131,7 @@
    "key": "TEZ JOHNSON",
    "pos": "WR",
    "injury": "",
-   "practice": "Did Not Participate In Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   },
   {
@@ -3139,18 +3148,18 @@
    "name": "Jalen McMillan",
    "key": "JALEN MCMILLAN",
    "pos": "WR",
-   "injury": "",
+   "injury": "Knee, Calf",
    "practice": "Limited Participation in Practice",
-   "status": ""
+   "status": "Questionable"
   },
   {
    "team": "TB",
    "name": "Benjamin Morrison",
    "key": "BENJAMIN MORRISON",
    "pos": "CB",
-   "injury": "",
+   "injury": "Hamstring, Back",
    "practice": "Did Not Participate In Practice",
-   "status": ""
+   "status": "Out"
   },
   {
    "team": "TB",
@@ -3175,18 +3184,18 @@
    "name": "Christian Rozeboom",
    "key": "CHRISTIAN ROZEBOOM",
    "pos": "LB",
-   "injury": "",
+   "injury": "Finger",
    "practice": "Full Participation in Practice",
-   "status": ""
+   "status": "Questionable"
   },
   {
    "team": "TB",
    "name": "Elijah Simmons",
    "key": "ELIJAH SIMMONS",
    "pos": "DT",
-   "injury": "",
-   "practice": "Limited Participation in Practice",
-   "status": ""
+   "injury": "Concussion",
+   "practice": "Full Participation in Practice",
+   "status": "Questionable"
   },
   {
    "team": "TB",
@@ -3202,9 +3211,9 @@
    "name": "Antoine Winfield Jr.",
    "key": "ANTOINE WINFIELD",
    "pos": "S",
-   "injury": "",
+   "injury": "Ankle",
    "practice": "Did Not Participate In Practice",
-   "status": ""
+   "status": "Out"
   }
  ]
 }
