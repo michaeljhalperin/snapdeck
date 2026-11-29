@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T01:49:38Z",
+ "updated": "2026-11-29T08:05:18Z",
  "source": "https://www.nfl.com/injuries/",
  "season": 2026,
  "week": 12,
@@ -1573,9 +1573,9 @@
    "name": "Cam Taylor-Britt",
    "key": "CAM TAYLOR BRITT",
    "pos": "CB",
-   "injury": "Groin",
+   "injury": "",
    "practice": "Full Participation in Practice",
-   "status": "Questionable"
+   "status": ""
   },
   {
    "team": "IND",
