@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:28:56Z",
+ "updated": "2026-12-03T20:50:42Z",
  "source": "https://www.nfl.com/injuries/",
  "season": 2026,
  "week": 13,
@@ -1026,6 +1026,24 @@
   },
   {
    "team": "SF",
+   "name": "Keenan Allen",
+   "key": "KEENAN ALLEN",
+   "pos": "WR",
+   "injury": "",
+   "practice": "Did Not Participate In Practice",
+   "status": ""
+  },
+  {
+   "team": "SF",
+   "name": "Ji'Ayir Brown",
+   "key": "JI AYIR BROWN",
+   "pos": "S",
+   "injury": "",
+   "practice": "Did Not Participate In Practice",
+   "status": ""
+  },
+  {
+   "team": "SF",
    "name": "DeForest Buckner",
    "key": "DEFOREST BUCKNER",
    "pos": "DT",
@@ -1053,11 +1071,29 @@
   },
   {
    "team": "SF",
+   "name": "Dre Greenlaw",
+   "key": "DRE GREENLAW",
+   "pos": "LB",
+   "injury": "",
+   "practice": "Limited Participation in Practice",
+   "status": ""
+  },
+  {
+   "team": "SF",
    "name": "Mac Jones",
    "key": "MAC JONES",
    "pos": "QB",
    "injury": "",
    "practice": "Limited Participation in Practice",
+   "status": ""
+  },
+  {
+   "team": "SF",
+   "name": "Christian McCaffrey",
+   "key": "CHRISTIAN MCCAFFREY",
+   "pos": "RB",
+   "injury": "",
+   "practice": "Did Not Participate In Practice",
    "status": ""
   },
   {
@@ -1121,6 +1157,15 @@
    "pos": "DT",
    "injury": "",
    "practice": "Limited Participation in Practice",
+   "status": ""
+  },
+  {
+   "team": "SF",
+   "name": "Trent Williams",
+   "key": "TRENT WILLIAMS",
+   "pos": "T",
+   "injury": "",
+   "practice": "Did Not Participate In Practice",
    "status": ""
   },
   {
