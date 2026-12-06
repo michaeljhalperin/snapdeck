@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:03:36Z",
+ "updated": "2026-12-06T02:01:06Z",
  "source": "https://www.nfl.com/injuries/",
  "season": 2026,
  "week": 13,
@@ -275,7 +275,7 @@
    "pos": "RB",
    "injury": "Back",
    "practice": "Full Participation in Practice",
-   "status": "Questionable"
+   "status": "Out"
   },
   {
    "team": "DET",
@@ -725,7 +725,7 @@
    "pos": "LB",
    "injury": "Knee",
    "practice": "Limited Participation in Practice",
-   "status": "Questionable"
+   "status": "Out"
   },
   {
    "team": "CIN",
@@ -804,9 +804,9 @@
    "name": "Harold Fannin Jr.",
    "key": "HAROLD FANNIN",
    "pos": "TE",
-   "injury": "Concussion",
+   "injury": "",
    "practice": "Limited Participation in Practice",
-   "status": "Questionable"
+   "status": ""
   },
   {
    "team": "CLE",
@@ -2811,9 +2811,9 @@
    "name": "Gennings Dunker",
    "key": "GENNINGS DUNKER",
    "pos": "G",
-   "injury": "Knee",
+   "injury": "",
    "practice": "Full Participation in Practice",
-   "status": "Questionable"
+   "status": ""
   },
   {
    "team": "PIT",
@@ -2928,18 +2928,18 @@
    "name": "TJ Bass",
    "key": "TJ BASS",
    "pos": "G",
-   "injury": "",
+   "injury": "Knee",
    "practice": "Did Not Participate In Practice",
-   "status": ""
+   "status": "Out"
   },
   {
    "team": "DAL",
    "name": "Tyler Booker",
    "key": "TYLER BOOKER",
    "pos": "G",
-   "injury": "",
+   "injury": "Ankle",
    "practice": "Limited Participation in Practice",
-   "status": ""
+   "status": "Questionable"
   },
   {
    "team": "DAL",
@@ -2947,7 +2947,7 @@
    "key": "CAMDEN BROWN",
    "pos": "WR",
    "injury": "",
-   "practice": "Did Not Participate In Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   },
   {
@@ -2955,18 +2955,18 @@
    "name": "Jake Ferguson",
    "key": "JAKE FERGUSON",
    "pos": "TE",
-   "injury": "",
+   "injury": "Knee, Ankle",
    "practice": "Did Not Participate In Practice",
-   "status": ""
+   "status": "Out"
   },
   {
    "team": "DAL",
    "name": "Malachi Lawrence",
    "key": "MALACHI LAWRENCE",
    "pos": "LB",
-   "injury": "",
+   "injury": "Ankle",
    "practice": "Full Participation in Practice",
-   "status": ""
+   "status": "Questionable"
   },
   {
    "team": "DAL",
@@ -2982,9 +2982,9 @@
    "name": "Jonathan Mingo",
    "key": "JONATHAN MINGO",
    "pos": "WR",
-   "injury": "",
+   "injury": "Ankle",
    "practice": "Did Not Participate In Practice",
-   "status": ""
+   "status": "Out"
   },
   {
    "team": "DAL",
@@ -3000,18 +3000,18 @@
    "name": "LT Overton",
    "key": "LT OVERTON",
    "pos": "DT",
-   "injury": "",
+   "injury": "Shoulder",
    "practice": "Did Not Participate In Practice",
-   "status": ""
+   "status": "Out"
   },
   {
    "team": "DAL",
    "name": "KaVontae Turpin",
    "key": "KAVONTAE TURPIN",
    "pos": "WR",
-   "injury": "",
+   "injury": "Toe",
    "practice": "Did Not Participate In Practice",
-   "status": ""
+   "status": "Out"
   },
   {
    "team": "DAL",
@@ -3019,7 +3019,7 @@
    "key": "QUINNEN WILLIAMS",
    "pos": "DT",
    "injury": "",
-   "practice": "Limited Participation in Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   },
   {
@@ -3027,9 +3027,9 @@
    "name": "Anthony Bradford",
    "key": "ANTHONY BRADFORD",
    "pos": "G",
-   "injury": "",
+   "injury": "Knee",
    "practice": "Did Not Participate In Practice",
-   "status": ""
+   "status": "Out"
   },
   {
    "team": "SEA",
@@ -3055,7 +3055,7 @@
    "key": "ERNEST JONES",
    "pos": "LB",
    "injury": "",
-   "practice": "Limited Participation in Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   },
   {
@@ -3064,7 +3064,7 @@
    "key": "COOPER KUPP",
    "pos": "WR",
    "injury": "",
-   "practice": "Did Not Participate In Practice",
+   "practice": "Limited Participation in Practice",
    "status": ""
   },
   {
@@ -3073,7 +3073,7 @@
    "key": "DEMARCUS LAWRENCE",
    "pos": "LB",
    "injury": "",
-   "practice": "Limited Participation in Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   },
   {
@@ -3081,9 +3081,9 @@
    "name": "Abraham Lucas",
    "key": "ABRAHAM LUCAS",
    "pos": "T",
-   "injury": "",
+   "injury": "Ankle",
    "practice": "Did Not Participate In Practice",
-   "status": ""
+   "status": "Out"
   },
   {
    "team": "SEA",
@@ -3109,7 +3109,7 @@
    "key": "UCHENNA NWOSU",
    "pos": "LB",
    "injury": "",
-   "practice": "Limited Participation in Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   },
   {
@@ -3126,18 +3126,18 @@
    "name": "Jadarian Price",
    "key": "JADARIAN PRICE",
    "pos": "RB",
-   "injury": "",
+   "injury": "Knee",
    "practice": "Did Not Participate In Practice",
-   "status": ""
+   "status": "Out"
   },
   {
    "team": "SEA",
    "name": "Jarran Reed",
    "key": "JARRAN REED",
    "pos": "DT",
-   "injury": "",
+   "injury": "Toe",
    "practice": "Did Not Participate In Practice",
-   "status": ""
+   "status": "Out"
   },
   {
    "team": "SEA",
@@ -3163,7 +3163,7 @@
    "key": "LEONARD WILLIAMS",
    "pos": "DT",
    "injury": "",
-   "practice": "Limited Participation in Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   }
  ]
