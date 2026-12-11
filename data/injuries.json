@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:45:31Z",
+ "updated": "2026-12-11T15:55:36Z",
  "source": "https://www.nfl.com/injuries/",
  "season": 2026,
  "week": 14,
@@ -2274,7 +2274,7 @@
    "key": "QUENTON NELSON",
    "pos": "G",
    "injury": "",
-   "practice": "Limited Participation in Practice",
+   "practice": "Did Not Participate In Practice",
    "status": ""
   },
   {
@@ -2283,7 +2283,7 @@
    "key": "PATRICK O CONNELL",
    "pos": "LB",
    "injury": "",
-   "practice": "Limited Participation in Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   },
   {
@@ -2292,7 +2292,7 @@
    "key": "NEHEMIAH PRITCHETT",
    "pos": "CB",
    "injury": "",
-   "practice": "Limited Participation in Practice",
+   "practice": "Did Not Participate In Practice",
    "status": ""
   },
   {
@@ -2301,7 +2301,7 @@
    "key": "JARRAN REED",
    "pos": "DT",
    "injury": "",
-   "practice": "Full Participation in Practice",
+   "practice": "Limited Participation in Practice",
    "status": ""
   },
   {
@@ -2310,7 +2310,7 @@
    "key": "JAXON SMITH NJIGBA",
    "pos": "WR",
    "injury": "",
-   "practice": "Did Not Participate In Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   },
   {
@@ -2319,7 +2319,7 @@
    "key": "EMANUEL WILSON",
    "pos": "RB",
    "injury": "",
-   "practice": "Did Not Participate In Practice",
+   "practice": "Limited Participation in Practice",
    "status": ""
   },
   {
@@ -2338,6 +2338,15 @@
    "pos": "S",
    "injury": "",
    "practice": "Full Participation in Practice",
+   "status": ""
+  },
+  {
+   "team": "LAR",
+   "name": "Emmanuel Forbes",
+   "key": "EMMANUEL FORBES",
+   "pos": "CB",
+   "injury": "",
+   "practice": "Limited Participation in Practice",
    "status": ""
   },
   {
