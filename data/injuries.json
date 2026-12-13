@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:11:07Z",
+ "updated": "2026-12-13T04:58:59Z",
  "source": "https://www.nfl.com/injuries/",
  "season": 2026,
  "week": 14,
@@ -2345,9 +2345,9 @@
    "name": "Tyrone Tracy Jr.",
    "key": "TYRONE TRACY",
    "pos": "RB",
-   "injury": "Hamstring",
+   "injury": "",
    "practice": "Limited Participation in Practice",
-   "status": "Questionable"
+   "status": ""
   },
   {
    "team": "SEA",
@@ -2804,18 +2804,18 @@
    "name": "Rico Dowdle",
    "key": "RICO DOWDLE",
    "pos": "RB",
-   "injury": "",
-   "practice": "Full Participation in Practice",
-   "status": ""
+   "injury": "Concussion, Illness",
+   "practice": "Did Not Participate In Practice",
+   "status": "Questionable"
   },
   {
    "team": "PIT",
    "name": "Brandin Echols",
    "key": "BRANDIN ECHOLS",
    "pos": "CB",
-   "injury": "",
+   "injury": "Quadricep",
    "practice": "Did Not Participate In Practice",
-   "status": ""
+   "status": "Out"
   },
   {
    "team": "PIT",
@@ -2823,7 +2823,7 @@
    "key": "CAMERON HEYWARD",
    "pos": "DT",
    "injury": "",
-   "practice": "Did Not Participate In Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   },
   {
@@ -2831,9 +2831,9 @@
    "name": "Donte Kent",
    "key": "DONTE KENT",
    "pos": "CB",
-   "injury": "",
+   "injury": "Knee",
    "practice": "Full Participation in Practice",
-   "status": ""
+   "status": "Out"
   },
   {
    "team": "PIT",
@@ -2841,7 +2841,7 @@
    "key": "JALEN RAMSEY",
    "pos": "CB",
    "injury": "",
-   "practice": "Limited Participation in Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   },
   {
@@ -2849,9 +2849,9 @@
    "name": "Jack Sawyer",
    "key": "JACK SAWYER",
    "pos": "LB",
-   "injury": "",
+   "injury": "Knee",
    "practice": "Did Not Participate In Practice",
-   "status": ""
+   "status": "Out"
   },
   {
    "team": "PIT",
@@ -2859,7 +2859,7 @@
    "key": "ROBERT TONYAN",
    "pos": "TE",
    "injury": "",
-   "practice": "Limited Participation in Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   },
   {
@@ -2877,7 +2877,7 @@
    "key": "T J WATT",
    "pos": "LB",
    "injury": "",
-   "practice": "Did Not Participate In Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   },
   {
@@ -2922,7 +2922,7 @@
    "key": "JAKOBI MEYERS",
    "pos": "WR",
    "injury": "",
-   "practice": "Limited Participation in Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   },
   {
@@ -2940,7 +2940,7 @@
    "key": "QUINTIN MORRIS",
    "pos": "TE",
    "injury": "",
-   "practice": "Limited Participation in Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   },
   {
@@ -2949,7 +2949,7 @@
    "key": "FOYESADE OLUOKUN",
    "pos": "LB",
    "injury": "",
-   "practice": "Did Not Participate In Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   },
   {
@@ -2975,9 +2975,9 @@
    "name": "Bhayshul Tuten",
    "key": "BHAYSHUL TUTEN",
    "pos": "RB",
-   "injury": "",
+   "injury": "Ankle, Foot",
    "practice": "Limited Participation in Practice",
-   "status": ""
+   "status": "Questionable"
   },
   {
    "team": "JAX",
@@ -2985,7 +2985,7 @@
    "key": "COLE VAN LANEN",
    "pos": "T",
    "injury": "",
-   "practice": "Limited Participation in Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   },
   {
@@ -2993,9 +2993,9 @@
    "name": "Parker Washington",
    "key": "PARKER WASHINGTON",
    "pos": "WR",
-   "injury": "",
+   "injury": "Shoulder",
    "practice": "Limited Participation in Practice",
-   "status": ""
+   "status": "Out"
   }
  ]
 }
