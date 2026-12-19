@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:25:02Z",
+ "updated": "2026-12-19T23:41:52Z",
  "source": "https://www.nfl.com/injuries/",
  "season": 2026,
  "week": 15,
@@ -907,9 +907,9 @@
    "name": "Micheal Clemons",
    "key": "MICHEAL CLEMONS",
    "pos": "DE",
-   "injury": "Toe",
+   "injury": "",
    "practice": "Full Participation in Practice",
-   "status": "Questionable"
+   "status": ""
   },
   {
    "team": "IND",
@@ -1006,9 +1006,9 @@
    "name": "Justin Walley",
    "key": "JUSTIN WALLEY",
    "pos": "CB",
-   "injury": "Hip",
+   "injury": "",
    "practice": "Did Not Participate In Practice",
-   "status": "Questionable"
+   "status": ""
   },
   {
    "team": "IND",
@@ -3005,7 +3005,7 @@
    "key": "WILL CAMPBELL",
    "pos": "T",
    "injury": "",
-   "practice": "Limited Participation in Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   },
   {
@@ -3013,18 +3013,18 @@
    "name": "Tommy DeVito",
    "key": "TOMMY DEVITO",
    "pos": "QB",
-   "injury": "",
+   "injury": "Chest",
    "practice": "Limited Participation in Practice",
-   "status": ""
+   "status": "Questionable"
   },
   {
    "team": "NE",
    "name": "DeMario Douglas",
    "key": "DEMARIO DOUGLAS",
    "pos": "WR",
-   "injury": "",
+   "injury": "Ankle, Hip",
    "practice": "Limited Participation in Practice",
-   "status": ""
+   "status": "Questionable"
   },
   {
    "team": "NE",
@@ -3041,7 +3041,7 @@
    "key": "REGGIE GILLIAM",
    "pos": "FB",
    "injury": "",
-   "practice": "Limited Participation in Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   },
   {
@@ -3049,27 +3049,27 @@
    "name": "TreVeyon Henderson",
    "key": "TREVEYON HENDERSON",
    "pos": "RB",
-   "injury": "",
-   "practice": "Limited Participation in Practice",
-   "status": ""
+   "injury": "Illness",
+   "practice": "Full Participation in Practice",
+   "status": "Questionable"
   },
   {
    "team": "NE",
    "name": "Caleb Lomu",
    "key": "CALEB LOMU",
    "pos": "T",
-   "injury": "",
+   "injury": "Knee",
    "practice": "Did Not Participate In Practice",
-   "status": ""
+   "status": "Out"
   },
   {
    "team": "NE",
    "name": "Drake Maye",
    "key": "DRAKE MAYE",
    "pos": "QB",
-   "injury": "",
+   "injury": "Fibula",
    "practice": "Did Not Participate In Practice",
-   "status": ""
+   "status": "Out"
   },
   {
    "team": "NE",
@@ -3077,7 +3077,7 @@
    "key": "MORGAN MOSES",
    "pos": "T",
    "injury": "",
-   "practice": "Limited Participation in Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   },
   {
@@ -3086,7 +3086,7 @@
    "key": "DARIUS MUASAU",
    "pos": "LB",
    "injury": "",
-   "practice": "Limited Participation in Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   },
   {
@@ -3095,7 +3095,7 @@
    "key": "MATT PRYOR",
    "pos": "G",
    "injury": "",
-   "practice": "Limited Participation in Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   },
   {
@@ -3104,7 +3104,7 @@
    "key": "RHAMONDRE STEVENSON",
    "pos": "RB",
    "injury": "",
-   "practice": "Limited Participation in Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   },
   {
@@ -3121,9 +3121,9 @@
    "name": "Jeffrey Bassa",
    "key": "JEFFREY BASSA",
    "pos": "LB",
-   "injury": "",
+   "injury": "Ankle, Shoulder",
    "practice": "Limited Participation in Practice",
-   "status": ""
+   "status": "Questionable"
   },
   {
    "team": "KC",
@@ -3133,6 +3133,15 @@
    "injury": "",
    "practice": "Full Participation in Practice",
    "status": ""
+  },
+  {
+   "team": "KC",
+   "name": "Bryson Eason",
+   "key": "BRYSON EASON",
+   "pos": "DT",
+   "injury": "Illness",
+   "practice": "Did Not Participate In Practice",
+   "status": "Questionable"
   },
   {
    "team": "KC",
@@ -3166,18 +3175,18 @@
    "name": "Jaylon Moore",
    "key": "JAYLON MOORE",
    "pos": "T",
-   "injury": "",
+   "injury": "Ankle",
    "practice": "Limited Participation in Practice",
-   "status": ""
+   "status": "Questionable"
   },
   {
    "team": "KC",
    "name": "Omarr Norman-Lott",
    "key": "OMARR NORMAN LOTT",
    "pos": "DT",
-   "injury": "",
+   "injury": "Knee",
    "practice": "Limited Participation in Practice",
-   "status": ""
+   "status": "Questionable"
   },
   {
    "team": "KC",
@@ -3185,7 +3194,7 @@
    "key": "JAYDN OTT",
    "pos": "RB",
    "injury": "",
-   "practice": "Did Not Participate In Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   },
   {
@@ -3211,9 +3220,9 @@
    "name": "L'Jarius Sneed",
    "key": "L JARIUS SNEED",
    "pos": "CB",
-   "injury": "",
+   "injury": "Knee",
    "practice": "Full Participation in Practice",
-   "status": ""
+   "status": "Questionable"
   }
  ]
 }
