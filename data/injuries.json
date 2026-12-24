@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:53:12Z",
+ "updated": "2026-12-24T19:20:45Z",
  "source": "https://www.nfl.com/injuries/",
  "season": 2026,
  "week": 16,
@@ -1461,6 +1461,51 @@
    "status": ""
   },
   {
+   "team": "TB",
+   "name": "Alex Anzalone",
+   "key": "ALEX ANZALONE",
+   "pos": "LB",
+   "injury": "",
+   "practice": "Did Not Participate In Practice",
+   "status": ""
+  },
+  {
+   "team": "TB",
+   "name": "Evan Deckers",
+   "key": "EVAN DECKERS",
+   "pos": "LS",
+   "injury": "",
+   "practice": "Full Participation in Practice",
+   "status": ""
+  },
+  {
+   "team": "TB",
+   "name": "Bucky Irving",
+   "key": "BUCKY IRVING",
+   "pos": "RB",
+   "injury": "",
+   "practice": "Did Not Participate In Practice",
+   "status": ""
+  },
+  {
+   "team": "TB",
+   "name": "Justin Skule",
+   "key": "JUSTIN SKULE",
+   "pos": "T",
+   "injury": "",
+   "practice": "Limited Participation in Practice",
+   "status": ""
+  },
+  {
+   "team": "TB",
+   "name": "Antoine Winfield Jr.",
+   "key": "ANTOINE WINFIELD",
+   "pos": "S",
+   "injury": "",
+   "practice": "Limited Participation in Practice",
+   "status": ""
+  },
+  {
    "team": "ATL",
    "name": "Billy Bowman Jr.",
    "key": "BILLY BOWMAN",
@@ -1980,6 +2025,15 @@
    "pos": "LB",
    "injury": "",
    "practice": "Did Not Participate In Practice",
+   "status": ""
+  },
+  {
+   "team": "ARI",
+   "name": "Ke'Shawn Williams",
+   "key": "KE SHAWN WILLIAMS",
+   "pos": "WR",
+   "injury": "",
+   "practice": "Limited Participation in Practice",
    "status": ""
   },
   {
