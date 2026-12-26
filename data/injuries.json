@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:09:14Z",
+ "updated": "2026-12-26T00:50:42Z",
  "source": "https://www.nfl.com/injuries/",
  "season": 2026,
  "week": 16,
@@ -1042,9 +1042,9 @@
    "name": "Akeem Davis-Gaither",
    "key": "AKEEM DAVIS GAITHER",
    "pos": "LB",
-   "injury": "Knee",
+   "injury": "",
    "practice": "Full Participation in Practice",
-   "status": "Questionable"
+   "status": ""
   },
   {
    "team": "IND",
