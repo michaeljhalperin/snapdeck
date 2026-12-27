@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:53:44Z",
+ "updated": "2026-12-27T00:18:46Z",
  "source": "https://www.nfl.com/injuries/",
  "season": 2026,
  "week": 16,
@@ -1402,9 +1402,9 @@
    "name": "Chris Boswell",
    "key": "CHRIS BOSWELL",
    "pos": "K",
-   "injury": "Back",
+   "injury": "",
    "practice": "Full Participation in Practice",
-   "status": "Questionable"
+   "status": ""
   },
   {
    "team": "PIT",
@@ -1431,16 +1431,16 @@
    "pos": "TE",
    "injury": "Knee, Hamstring",
    "practice": "Did Not Participate In Practice",
-   "status": "Questionable"
+   "status": "Out"
   },
   {
    "team": "PIT",
    "name": "Nick Herbig",
    "key": "NICK HERBIG",
    "pos": "LB",
-   "injury": "Ribs",
+   "injury": "",
    "practice": "Full Participation in Practice",
-   "status": "Questionable"
+   "status": ""
   },
   {
    "team": "PIT",
@@ -1798,9 +1798,9 @@
    "name": "Quincy Williams",
    "key": "QUINCY WILLIAMS",
    "pos": "LB",
-   "injury": "Concussion",
+   "injury": "",
    "practice": "Limited Participation in Practice",
-   "status": "Questionable"
+   "status": ""
   },
   {
    "team": "CLE",
@@ -1861,9 +1861,9 @@
    "name": "Jaylinn Hawkins",
    "key": "JAYLINN HAWKINS",
    "pos": "S",
-   "injury": "",
+   "injury": "Back",
    "practice": "Full Participation in Practice",
-   "status": ""
+   "status": "Out"
   },
   {
    "team": "BAL",
@@ -1975,6 +1975,15 @@
   },
   {
    "team": "NE",
+   "name": "Christian Gonzalez",
+   "key": "CHRISTIAN GONZALEZ",
+   "pos": "CB",
+   "injury": "Illness",
+   "practice": "",
+   "status": "Questionable"
+  },
+  {
+   "team": "NE",
    "name": "TreVeyon Henderson",
    "key": "TREVEYON HENDERSON",
    "pos": "RB",
@@ -2052,7 +2061,7 @@
    "pos": "G",
    "injury": "Knee",
    "practice": "Limited Participation in Practice",
-   "status": "Questionable"
+   "status": "Doubtful"
   },
   {
    "team": "NYJ",
@@ -2179,6 +2188,15 @@
    "injury": "Knee",
    "practice": "Did Not Participate In Practice",
    "status": "Out"
+  },
+  {
+   "team": "NO",
+   "name": "Vernon Broughton",
+   "key": "VERNON BROUGHTON",
+   "pos": "DT",
+   "injury": "Illness",
+   "practice": "",
+   "status": "Questionable"
   },
   {
    "team": "NO",
@@ -2950,18 +2968,18 @@
    "name": "Paulson Adebo",
    "key": "PAULSON ADEBO",
    "pos": "CB",
-   "injury": "",
+   "injury": "Shoulder",
    "practice": "Did Not Participate In Practice",
-   "status": ""
+   "status": "Out"
   },
   {
    "team": "NYG",
    "name": "Deonte Banks",
    "key": "DEONTE BANKS",
    "pos": "CB",
-   "injury": "",
+   "injury": "Concussion",
    "practice": "Did Not Participate In Practice",
-   "status": ""
+   "status": "Out"
   },
   {
    "team": "NYG",
@@ -2969,7 +2987,7 @@
    "key": "CHRIS MANHERTZ",
    "pos": "TE",
    "injury": "",
-   "practice": "Limited Participation in Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   },
   {
@@ -2986,18 +3004,18 @@
    "name": "Darnell Mooney",
    "key": "DARNELL MOONEY",
    "pos": "WR",
-   "injury": "",
-   "practice": "Did Not Participate In Practice",
-   "status": ""
+   "injury": "Knee",
+   "practice": "Limited Participation in Practice",
+   "status": "Out"
   },
   {
    "team": "NYG",
    "name": "Jon Runyan",
    "key": "JON RUNYAN",
    "pos": "G",
-   "injury": "",
+   "injury": "Knee",
    "practice": "Did Not Participate In Practice",
-   "status": ""
+   "status": "Out"
   },
   {
    "team": "NYG",
@@ -3014,7 +3032,7 @@
    "key": "KAYVON THIBODEAUX",
    "pos": "LB",
    "injury": "",
-   "practice": "Limited Participation in Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   },
   {
@@ -3022,54 +3040,63 @@
    "name": "Devin Cochran",
    "key": "DEVIN COCHRAN",
    "pos": "T",
-   "injury": "",
+   "injury": "Knee",
    "practice": "Limited Participation in Practice",
-   "status": ""
+   "status": "Questionable"
   },
   {
    "team": "DET",
    "name": "Thomas Harper",
    "key": "THOMAS HARPER",
    "pos": "S",
-   "injury": "",
-   "practice": "Full Participation in Practice",
-   "status": ""
+   "injury": "Ankle",
+   "practice": "Did Not Participate In Practice",
+   "status": "Out"
   },
   {
    "team": "DET",
    "name": "Tyler Lacy",
    "key": "TYLER LACY",
    "pos": "DE",
-   "injury": "",
+   "injury": "Shoulder",
    "practice": "Limited Participation in Practice",
-   "status": ""
+   "status": "Questionable"
   },
   {
    "team": "DET",
    "name": "Giovanni Manu",
    "key": "GIOVANNI MANU",
    "pos": "T",
-   "injury": "",
+   "injury": "Achilles",
    "practice": "Full Participation in Practice",
-   "status": ""
+   "status": "Out"
   },
   {
    "team": "DET",
    "name": "Blake Miller",
    "key": "BLAKE MILLER",
    "pos": "T",
-   "injury": "",
+   "injury": "Knee",
    "practice": "Did Not Participate In Practice",
-   "status": ""
+   "status": "Out"
+  },
+  {
+   "team": "DET",
+   "name": "Trevor Nowaske",
+   "key": "TREVOR NOWASKE",
+   "pos": "LB",
+   "injury": "Illness",
+   "practice": "Did Not Participate In Practice",
+   "status": "Questionable"
   },
   {
    "team": "DET",
    "name": "Isiah Pacheco",
    "key": "ISIAH PACHECO",
    "pos": "RB",
-   "injury": "",
+   "injury": "Ankle",
    "practice": "Limited Participation in Practice",
-   "status": ""
+   "status": "Questionable"
   },
   {
    "team": "DET",
@@ -3085,9 +3112,9 @@
    "name": "Amon-Ra St. Brown",
    "key": "AMON RA ST BROWN",
    "pos": "WR",
-   "injury": "",
+   "injury": "Ribs",
    "practice": "Limited Participation in Practice",
-   "status": ""
+   "status": "Questionable"
   },
   {
    "team": "DET",
