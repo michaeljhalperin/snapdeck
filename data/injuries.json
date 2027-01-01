@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:45:13Z",
+ "updated": "2027-01-01T20:38:08Z",
  "source": "https://www.nfl.com/injuries/",
  "season": 2026,
  "week": 17,
@@ -746,7 +746,7 @@
    "key": "IRVIN CHARLES",
    "pos": "WR",
    "injury": "",
-   "practice": "Did Not Participate In Practice",
+   "practice": "Limited Participation in Practice",
    "status": ""
   },
   {
@@ -755,7 +755,7 @@
    "key": "DERICK HALL",
    "pos": "LB",
    "injury": "",
-   "practice": "Limited Participation in Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   },
   {
@@ -773,7 +773,7 @@
    "key": "JOSH JOBE",
    "pos": "CB",
    "injury": "",
-   "practice": "Limited Participation in Practice",
+   "practice": "Did Not Participate In Practice",
    "status": ""
   },
   {
@@ -827,7 +827,7 @@
    "key": "JAXON SMITH NJIGBA",
    "pos": "WR",
    "injury": "",
-   "practice": "Did Not Participate In Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   },
   {
@@ -845,7 +845,7 @@
    "key": "EMANUEL WILSON",
    "pos": "RB",
    "injury": "",
-   "practice": "Limited Participation in Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   },
   {
@@ -1156,6 +1156,15 @@
   },
   {
    "team": "TB",
+   "name": "Graham Barton",
+   "key": "GRAHAM BARTON",
+   "pos": "C",
+   "injury": "Concussion",
+   "practice": "Did Not Participate In Practice",
+   "status": "Out"
+  },
+  {
+   "team": "TB",
    "name": "Yaya Diaby",
    "key": "YAYA DIABY",
    "pos": "LB",
@@ -1177,18 +1186,18 @@
    "name": "Bucky Irving",
    "key": "BUCKY IRVING",
    "pos": "RB",
-   "injury": "",
+   "injury": "Ankle, Not injury related - personal matter",
    "practice": "Did Not Participate In Practice",
-   "status": ""
+   "status": "Out"
   },
   {
    "team": "TB",
    "name": "Cody Mauch",
    "key": "CODY MAUCH",
    "pos": "G",
-   "injury": "",
-   "practice": "Limited Participation in Practice",
-   "status": ""
+   "injury": "Ankle",
+   "practice": "Did Not Participate In Practice",
+   "status": "Questionable"
   },
   {
    "team": "TB",
@@ -1204,9 +1213,18 @@
    "name": "Jacob Parrish",
    "key": "JACOB PARRISH",
    "pos": "CB",
-   "injury": "",
+   "injury": "Concussion",
    "practice": "Did Not Participate In Practice",
-   "status": ""
+   "status": "Out"
+  },
+  {
+   "team": "TB",
+   "name": "A'Shawn Robinson",
+   "key": "A SHAWN ROBINSON",
+   "pos": "DT",
+   "injury": "Knee",
+   "practice": "Limited Participation in Practice",
+   "status": "Questionable"
   },
   {
    "team": "TB",
@@ -1216,6 +1234,15 @@
    "injury": "",
    "practice": "Full Participation in Practice",
    "status": ""
+  },
+  {
+   "team": "TB",
+   "name": "Elijah Simmons",
+   "key": "ELIJAH SIMMONS",
+   "pos": "DT",
+   "injury": "Toe",
+   "practice": "Full Participation in Practice",
+   "status": "Questionable"
   },
   {
    "team": "TB",
@@ -1912,6 +1939,15 @@
   },
   {
    "team": "IND",
+   "name": "Cam Taylor-Britt",
+   "key": "CAM TAYLOR BRITT",
+   "pos": "CB",
+   "injury": "",
+   "practice": "Did Not Participate In Practice",
+   "status": ""
+  },
+  {
+   "team": "IND",
    "name": "Jaylahn Tuimoloau",
    "key": "JAYLAHN TUIMOLOAU",
    "pos": "DE",
@@ -2600,7 +2636,7 @@
    "key": "GARRETT BRADBURY",
    "pos": "C",
    "injury": "",
-   "practice": "Limited Participation in Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   },
   {
@@ -2608,18 +2644,18 @@
    "name": "Coby Bryant",
    "key": "COBY BRYANT",
    "pos": "S",
-   "injury": "",
+   "injury": "Knee",
    "practice": "Full Participation in Practice",
-   "status": ""
+   "status": "Questionable"
   },
   {
    "team": "CHI",
    "name": "Kyler Gordon",
    "key": "KYLER GORDON",
    "pos": "CB",
-   "injury": "",
+   "injury": "Hamstring",
    "practice": "Did Not Participate In Practice",
-   "status": ""
+   "status": "Out"
   },
   {
    "team": "CHI",
@@ -2627,7 +2663,7 @@
    "key": "JONAH JACKSON",
    "pos": "G",
    "injury": "",
-   "practice": "Did Not Participate In Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   },
   {
@@ -2635,9 +2671,9 @@
    "name": "Buddy Johnson",
    "key": "BUDDY JOHNSON",
    "pos": "LB",
-   "injury": "",
+   "injury": "Hamstring",
    "practice": "Did Not Participate In Practice",
-   "status": ""
+   "status": "Out"
   },
   {
    "team": "CHI",
@@ -2654,7 +2690,7 @@
    "key": "CAM LEWIS",
    "pos": "S",
    "injury": "",
-   "practice": "Did Not Participate In Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   },
   {
@@ -2662,9 +2698,9 @@
    "name": "Kyle Monangai",
    "key": "KYLE MONANGAI",
    "pos": "RB",
-   "injury": "",
+   "injury": "Knee",
    "practice": "Did Not Participate In Practice",
-   "status": ""
+   "status": "Out"
   },
   {
    "team": "CHI",
@@ -2672,7 +2708,7 @@
    "key": "CLARK PHILLIPS",
    "pos": "CB",
    "injury": "",
-   "practice": "Limited Participation in Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   },
   {
@@ -2680,18 +2716,18 @@
    "name": "Sam Roush",
    "key": "SAM ROUSH",
    "pos": "TE",
-   "injury": "",
+   "injury": "kidney",
    "practice": "Did Not Participate In Practice",
-   "status": ""
+   "status": "Out"
   },
   {
    "team": "CHI",
    "name": "Zavier Scott",
    "key": "ZAVIER SCOTT",
    "pos": "RB",
-   "injury": "",
+   "injury": "Thumb",
    "practice": "Full Participation in Practice",
-   "status": ""
+   "status": "Questionable"
   },
   {
    "team": "CHI",
@@ -2699,7 +2735,7 @@
    "key": "DILLON THIENEMAN",
    "pos": "S",
    "injury": "",
-   "practice": "Limited Participation in Practice",
+   "practice": "Full Participation in Practice",
    "status": ""
   },
   {
@@ -2707,9 +2743,9 @@
    "name": "Darnell Wright",
    "key": "DARNELL WRIGHT",
    "pos": "T",
-   "injury": "",
+   "injury": "Back",
    "practice": "Did Not Participate In Practice",
-   "status": ""
+   "status": "Questionable"
   },
   {
    "team": "PHI",
